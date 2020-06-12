@@ -7,7 +7,7 @@
 		@include vendor('align-items', 'center');
 		@include vendor('display', 'flex');
 		@include vendor('justify-content', 'center');
-		background-image: url('../../images/banner.jpg');
+		background-image: url('../../images/cmb.mp4');
 		background-position: center;
 		background-repeat: no-repeat;
 		background-size: cover;
@@ -68,7 +68,7 @@
 		&:before {
 			@include vendor('transition', 'opacity 3s ease');
 			@include vendor('transition-delay', '#{_duration(banner) * 1.25}');
-			background: _palette(accent2,bg);
+			background: _palette(accent2,bg);/*.bg-grey.bg-lighten-4  */
 			content: '';
 			display: block;
 			height: 100%;
